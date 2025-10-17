@@ -1,0 +1,74 @@
+.dashboard{
+  display: flex;
+  flex-direction: column;
+
+  background-color: #f7f8c6;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  height: 70vh;
+  width: 25vw;
+  border-radius: 15px;
+
+  gap: 6%;
+}
+
+.user-info{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 5%;
+  width: 88%;
+  height: 15%;
+
+  background-color: #c2c2a2;
+
+  color: #262626;
+  text-align: left;
+  word-break: break-all;
+
+  border-radius: 15px;
+}
+
+.user-avatar{
+  height: 50px;
+  width: 50px;
+
+  border-radius: 50px ;
+}
+
+.logout-btn{
+  width: 40px;
+  height: 40px;
+  border-radius: 15px;
+
+  border: .8 solid #262626;
+  background-color: transparent;
+}.logout-btn:hover{
+  transform: scale(90%);
+  background-color: lightblue;
+}
+
+.tarefas-container{
+  display: flex;
+
+  flex-direction: column;
+  gap: 10px;
+  max-height: 600px;
+
+  font-size: 30px bold;
+}
+
+.lista-tarefas{
+  max-height: 180px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  background-color: #262626;
+  color: #c2c2a2;
+
+  border-radius: 15px;
+}
